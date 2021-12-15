@@ -29,7 +29,7 @@ Webflix is a clone of Netflix - a subscription streaming service that offers use
 
 ### 6. Watching Titles (3 Days)
 
-* After playing a title, Webflix will enter a full-screen player and the title will begin to play.
+* After playing a title, Webflix will enter a full-screen player and the title/trailer will begin to play.
 * While playing a title, the user will be able to pause, rewind, fast-forward the video by buttons or progress bar scrolling.
 * Users will also be able to exit the video and return to that title's page by button.
 
