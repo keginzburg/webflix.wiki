@@ -1,5 +1,7 @@
 Welcome to the Webflix wiki!
 
+* Live site coming soon
+
 # Design Docs
 
 * [MVP List](https://github.com/keginzburg/webflix/wiki/MVP-List)
