@@ -73,8 +73,11 @@
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
 | `profile_id` | integer | not null, indexed, foreign key |
+| `video_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * `profile_id` references `profiles`
+* `video_id` references `videos`
 * index on `profile_id`
 * `belongs_to profile`
+* `belongs_to video`
