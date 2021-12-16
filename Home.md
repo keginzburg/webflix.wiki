@@ -7,3 +7,4 @@ Welcome to the Webflix wiki!
 * [MVP List](https://github.com/keginzburg/webflix/wiki/MVP-List)
 * [Database Schema](https://github.com/keginzburg/webflix/wiki/Database-Schema)
 * [Backend Routes](https://github.com/keginzburg/webflix/wiki/Backend-Routes)
+* [Sample State](https://github.com/keginzburg/webflix/wiki/Sample-State)
