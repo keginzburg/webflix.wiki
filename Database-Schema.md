@@ -26,7 +26,6 @@
 * `user_id` references `users`
 * `belongs_to user`
 * `has_many liked_videos through likes`
-* `has_one mylist`
 
 ## `videos`
 | **column name** | **data type** | **details** |
