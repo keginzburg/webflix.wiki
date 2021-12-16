@@ -11,7 +11,7 @@
 | `updated_at` | datetime | not null |
 * index on `email, unique: true`
 * index on `session_token, unique: true`
-* has_many profiles
+* `has_many profiles`
 
 ## `profiles`
 | **column name** | **data type** | **details** |
@@ -24,3 +24,57 @@
 | `updated_at` | datetime | not null |
 * index on `user_id`
 * `user_id` references `users`
+* `belongs_to user`
+* `has_many liked_videos through likes`
+* `has_one mylist`
+
+## `videos`
+| **column name** | **data type** | **details** |
+| --- | --- | --- |
+| `id` | integer | not null, primary key |
+| `title` | string | not null |
+| `description` | text | not null |
+| `year` | integer | not null |
+| `runtime` | string | not null |
+| `likes` | integer | not null |
+| `genre_id` | integer | not null, indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+* index on `genre_id`
+* `genre_id` references `genres`
+* `belongs_to genre`
+
+## `genres`
+| **column name** | **data type** | **details** |
+| --- | --- | --- |
+| `id` | integer | not null, primary key |
+| `genre` | string | not null, indexed |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+* index on `genre`
+* `has_many videos`
+
+## `likes`
+| **column name** | **data type** | **details** |
+| --- | --- | --- |
+| `id` | integer | not null, primary key |
+| `profile_id` | integer | not null, indexed, foreign key |
+| `video_id` | integer | not null, indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+* `profile_id` references `profiles`
+* `video_id` references `videos`
+* index on `[:video_id, :profile_id], unique: true`
+* `belongs_to profile`
+* `belongs_to video`
+
+## `mylists`
+| **column name** | **data type** | **details** |
+| --- | --- | --- |
+| `id` | integer | not null, primary key |
+| `profile_id` | integer | not null, indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+* `profile_id` references `profiles`
+* index on `profile_id`
+* `belongs_to profile`
