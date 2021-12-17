@@ -12,13 +12,13 @@ Webflix is a clone of Netflix - a subscription streaming service that offers use
 
 ### 3. Profiles (2 days) - CREATE, READ, UPDATE, DELETE
 
-* Users will be able to create new profiles.
-* Users will also be able to manage or delete existing profiles.
+* Users will be able to CREATE new profiles.
+* Users will also be able to UPDATE or DELETE existing profiles.
 * After selecting a specific profile, the user will be taken to Webflix's homepage.
 
 ### 4. Browsing Genres/Watching Titles (4 days) - READ
 
-* On the homepage, users will be able to browse Webflix's library of titles via curated categories and genres.
+* On the homepage, users will be able to READ Webflix's library of titles via curated categories and genres.
 * On the homepage, users will also be able to select other profiles and sign out from their accounts.
 * On hovering over a specific title, the user will be able to redirect to that title's page, where unique information will be displayed along with the ability to play the title.
 * After playing a title, Webflix will enter a full-screen player and the title/trailer will begin to play.
@@ -26,13 +26,13 @@ Webflix is a clone of Netflix - a subscription streaming service that offers use
 * Users will also be able to exit the video and return to that title's page by button.
 
 ### 5. My List (3 Days) - CREATE, READ, UPDATE, DELETE
-* Upon hovering over a title or visiting that title's page, the user will be able to add that title to their own My List.
-* The topmost category on the homepage will be the user's My List, which will update according to that user's preference.
+* Upon hovering over a title or visiting that title's page, the user will be able to add or DELETE that title from their My List.
+* The topmost category on the homepage will display the user's My List, which will UPDATE according to that user's preference.
 
 ### 6. Likes/Popular on Webflix (2 Days) - CREATE, READ, DELETE
 
-* Upon hovering over a title or visiting that title's page, the user will be able to like a video, adding to its like count. Subsequently, users will be able to dislike that video as well, subtracting from its like count.
-* Depending on their likes and dislikes, users will be able to change the trending titles in the Popular on Netflix category, depending on their likes and dislikes.
+* Upon hovering over a title or visiting that title's page, the user will be able to like a video, adding to its likes. Subsequently, users will be able to dislike that video as well, DELETING that added like from its like count.
+* Depending on their likes and dislikes, users will be able to change the trending titles in the Popular on Netflix category.
 
 ### 7. Production README (0.5 days)
 
@@ -47,4 +47,4 @@ Webflix is a clone of Netflix - a subscription streaming service that offers use
 ### 2. Continue Watching
 
 * After pausing and exiting a video, that title will be added to a Continue Watching for [name]" row on the homepage.
-* That title's progress bar will save its timestamp and play from their if the user resumes the title.
+* That title's progress bar will save its timestamp and play from that there if the user resumes the title.
