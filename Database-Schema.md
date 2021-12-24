@@ -77,6 +77,6 @@
 | `updated_at` | datetime | not null |
 * `profile_id` references `profiles`
 * `video_id` references `videos`
-* index on `profile_id`
+* index on `[:video_id, :profile_id], unique: true`
 * `belongs_to profile`
 * `belongs_to video`
