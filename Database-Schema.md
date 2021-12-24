@@ -18,11 +18,11 @@
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
 | `user_id` | integer | not null, indexed, foreign key |
-| `name` | string | not null |
+| `name` | string | not null, indexed |
 | `avatar` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-* index on `user_id`
+* index on `[:user_id, :name], unique: true`
 * `user_id` references `users`
 * `belongs_to user`
 * `has_many liked_videos through likes`
