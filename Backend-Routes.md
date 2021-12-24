@@ -13,9 +13,9 @@
 * `DELETE /api/session` - sign out
 
 ### `profiles`
-* `GET /api/profiles` - returns a user's own profiles
+* `GET /api/users/:id/profiles` - returns a user's own profiles
 * `GET /api/profile/:id` - returns the profile information for a single profile
-* `POST /api/profiles` - create a new profile for a user's account
+* `POST /api/users/:id/profiles` - create a new profile for a user's account
 * `PATCH /api/profile/:id` - update a profile from a user's account
 * `DELETE /api/profile/:id` - delete a profile from a user's account
 
