@@ -35,13 +35,13 @@
 | `description` | text | not null |
 | `year` | integer | not null |
 | `runtime` | string | not null |
-| `likes` | integer | not null |
 | `genre_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * index on `genre_id`
 * `genre_id` references `genres`
 * `belongs_to genre`
+* `has_many likers through likes`
 
 ## `genres`
 | **column name** | **data type** | **details** |
