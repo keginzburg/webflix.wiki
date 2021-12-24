@@ -34,7 +34,7 @@
 | `title` | string | not null |
 | `description` | text | not null |
 | `year` | integer | not null |
-| `runtime` | string | not null |
+| `runtime` | integer | not null |
 | `genre_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
