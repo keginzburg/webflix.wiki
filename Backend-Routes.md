@@ -23,14 +23,13 @@
 * `GET /api/videos` - returns all of the video information for titles offered on the homepage
 * `GET /api/video/:id` - returns all of the video information for a specific title
 
-### `genres`
-* `GET /api/genres` - returns all available genres/categories available in the library
-* `GET /api/genres/:id` - returns a single genre/category
+Note: genres and likes do not include a GET route because we will access this data through video associations. Video likes will be filtered depending on the current user/profile.
 
 ### `likes`
-* `POST /api/likes` - allows a user to like a video
-* `DELETE /api/likes/:id` - allows a user to unlike a video
+* `POST /api/likes` - allows a profile to like a video through association between video_id and profile_id
+* `DELETE /api/likes/:id` - allows a profile to unlike a video through association between video_id and profile_id
 
 ### `mylists`
-* `POST /api/mylists` - adds a selected video to a user's mylist through association between video_id and user_id
-* `DELETE /api/mylists/:id` - deletes a selected video from a user's mylist through association between video_id and user_id
+* `GET /api/profiles/:id/mylists` - returns all of the mylist videos for a specific profile
+* `POST /api/mylists` - adds a selected video to a profile's mylist through association between video_id and profile_id
+* `DELETE /api/mylists/:id` - deletes a selected video from a profile's mylist through association between video_id and profile_id
