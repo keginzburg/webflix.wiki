@@ -41,7 +41,7 @@ The following routes will be defined in the `App` Component.
     * `<TitleItem />`
   * `<Footer />`
 * `/title/:titleId`
-  * `<TitlePage />` (similar to `<TitleItem />`, but more elaborate)
+  * `<TitleShow />` (similar to `<TitleItem />`, but more elaborate)
 * `/watch/:titleId`
   * `<VideoPlayer />` (expands to full screen upon visiting frontend route)
 * `/YourAccount`
@@ -53,4 +53,4 @@ The following routes will be defined in the `App` Component.
 
 * profiles
 * manage profiles
-* title page
+* title show
