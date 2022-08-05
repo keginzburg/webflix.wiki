@@ -1,1 +1,0 @@
-Jackson is not a jabroni, he's cool in my book.
